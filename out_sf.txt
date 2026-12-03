@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/foss/designs/strong_arm/rx_check.py", line 17, in <module>
+    ap.add_argument("--opt", default="", help="opsi ngspice tambahan")
+  File "/usr/lib/python3.12/argparse.py", line 1507, in add_argument
+    return self._add_action(action)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/argparse.py", line 1889, in _add_action
+    self._optionals._add_action(action)
+  File "/usr/lib/python3.12/argparse.py", line 1709, in _add_action
+    action = super(_ArgumentGroup, self)._add_action(action)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/argparse.py", line 1521, in _add_action
+    self._check_conflict(action)
+  File "/usr/lib/python3.12/argparse.py", line 1658, in _check_conflict
+    conflict_handler(action, confl_optionals)
+  File "/usr/lib/python3.12/argparse.py", line 1667, in _handle_conflict_error
+    raise ArgumentError(action, message % conflict_string)
+argparse.ArgumentError: argument --opt: conflicting option string: --opt

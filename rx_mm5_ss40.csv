@@ -1,0 +1,6 @@
+corner,temp,vdd,tclk_ns,seed,errors,bits,nocross,core_avg_ps,core_max_ps,dec_max_ps,reset_def_mV,E_fJ_per_bit,result
+ss,-40,1.62,1.0,1,31,64,0,302,323,692,18.0,72,FAIL
+ss,-40,1.62,1.0,2,37,64,0,258,283,nan,57.7,96,FAIL
+ss,-40,1.62,1.0,3,31,64,0,269,299,582,65.5,88,FAIL
+ss,-40,1.62,1.0,4,27,64,0,288,325,nan,37.2,80,FAIL
+ss,-40,1.62,1.0,5,27,64,0,299,320,nan,22.9,72,FAIL

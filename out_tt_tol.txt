@@ -1,0 +1,5 @@
+amp=20 mV, bits=64, mm=0, vcm=0.9
+corner    T   vdd  tclk seed |     err nocr | core ps(avg/max) dec max | reset def mV | E fJ/bit | hasil
+tt       27   1.8     1    - |   0/64     0 |     133/142         353 |          0.4 |      149 | PASS
+
+hasil disimpan di /foss/designs/strong_arm/rx_check_results.csv

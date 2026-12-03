@@ -1,0 +1,9 @@
+amp=20 mV, bits=64, mm=0, vcm=0.9
+corner    T   vdd  tclk seed |     err nocr | core ps(avg/max) dec max | reset def mV | E fJ/bit | hasil
+ss      -40  1.62   1.6    - |   0/64     0 |     255/277         738 |          1.3 |      119 | PASS
+ss      -40  1.62   1.4    - |   0/64     0 |     255/277         738 |          5.0 |      118 | PASS
+ss      -40  1.62  1.25    - |   0/64     0 |     255/277         739 |         13.7 |      118 | PASS
+ss      -40  1.62   1.1    - |   0/64     0 |     254/277         741 |         36.4 |      116 | PASS
+ss      -40  1.62     1    - |   0/64     0 |     254/277         742 |         68.4 |      113 | FAIL
+
+hasil disimpan di rx_f_ss40.csv
