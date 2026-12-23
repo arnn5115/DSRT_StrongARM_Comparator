@@ -1,0 +1,7 @@
+  let tpre = 2.5*per - 5e-12
+  meas tran von_pre find v(von) at=$&tpre
+  meas tran vop_pre find v(vop) at=$&tpre
+  let tq1 = 4.9*per
+  let tq2 = 9.9*per
+  meas tran q_pos find v(q) at=$&tq1
+  meas tran q_neg find v(q) at=$&tq2

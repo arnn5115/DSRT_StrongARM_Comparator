@@ -1,0 +1,31 @@
+** sch_path: /foss/designs/strong_arm/strong_arm_core.sch
+.subckt strong_arm_core VDD VOP VON Q QB VIP VIN CLK VSS
+*.PININFO VIP:I VIN:I VON:O VOP:O VDD:B VSS:B CLK:I QB:O Q:O
+XM1 X VIP net1 VSS sky130_fd_pr__nfet_01v8 L=0.2 W=4 nf=2
+XM2 Y VIN net1 VSS sky130_fd_pr__nfet_01v8 L=0.2 W=4 nf=2
+XM3 VON VOP X VSS sky130_fd_pr__nfet_01v8 L=0.15 W=2 nf=1
+XM4 VOP VON Y VSS sky130_fd_pr__nfet_01v8 L=0.15 W=2 nf=1
+XM5 VON VOP VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=4 nf=2
+XM6 VOP VON VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=4 nf=2
+XS3 VON CLK VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1
+XS4 VOP CLK VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1
+XS2 Y CLK VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.45 nf=1
+XS1 X CLK VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.45 nf=1
+XMTail net1 CLK VSS VSS sky130_fd_pr__nfet_01v8 L=0.15 W=6 nf=2
+XM7 QB Q net2 VSS sky130_fd_pr__nfet_01v8 L=0.15 W=1 nf=1
+XS5 QB Q VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=2 nf=1
+XS6 QB VOP_BUF VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=2 nf=1
+XM8 net2 VOP_BUF VSS VSS sky130_fd_pr__nfet_01v8 L=0.15 W=1.5 nf=1
+XM9 Q QB net3 VSS sky130_fd_pr__nfet_01v8 L=0.15 W=1 nf=1
+XS7 Q QB VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=2 nf=1
+XS8 Q VON_BUF VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=2 nf=1
+XM10 net3 VON_BUF VSS VSS sky130_fd_pr__nfet_01v8 L=0.15 W=1.5 nf=1
+XMPB1 VOPB VOP VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1
+XMNB1 VOPB VOP VSS VSS sky130_fd_pr__nfet_01v8 L=0.15 W=0.5 nf=1
+XMPB2 VOP_BUF VOPB VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=2 nf=1
+XMNB2 VOP_BUF VOPB VSS VSS sky130_fd_pr__nfet_01v8 L=0.15 W=1 nf=1
+XMPB3 VONB VON VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1
+XMNB3 VONB VON VSS VSS sky130_fd_pr__nfet_01v8 L=0.15 W=0.5 nf=1
+XMPB4 VON_BUF VONB VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=2 nf=1
+XMNB4 VON_BUF VONB VSS VSS sky130_fd_pr__nfet_01v8 L=0.15 W=1 nf=1
+.ends

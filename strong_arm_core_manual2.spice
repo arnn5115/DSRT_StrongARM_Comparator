@@ -1,0 +1,36 @@
+* NGSPICE file created from strong_arm_core_manual2.ext - technology: sky130A
+
+.subckt strong_arm_core_manual2 VIN CLK VDD VSS QB VIP VON VOP Q
+X0 VOP CLK VDD VDD sky130_fd_pr__pfet_01v8 ad=0.35 pd=2.7 as=0.2 ps=1.4 w=1 l=0.15
+X1 a_n620_n370# VIP X VSS sky130_fd_pr__nfet_01v8 ad=0.4 pd=2.4 as=0.4 ps=2.4 w=2 l=0.2
+X2 VDD CLK X VDD sky130_fd_pr__pfet_01v8 ad=0.405 pd=2.7 as=0.4275 ps=2.8 w=0.45 l=0.15
+X3 VDD Q QB VDD sky130_fd_pr__pfet_01v8 ad=0.4 pd=2.4 as=0.7 ps=4.7 w=2 l=0.15
+X4 X VIP a_n620_n370# VSS sky130_fd_pr__nfet_01v8 ad=0.4 pd=2.4 as=0.7 ps=4.7 w=2 l=0.2
+X5 VOP VON Y VSS sky130_fd_pr__nfet_01v8 ad=0.7 pd=4.7 as=0.7 ps=4.7 w=2 l=0.15
+X6 Q QB a_1750_n450# VSS sky130_fd_pr__nfet_01v8 ad=0.35 pd=2.7 as=0.4925 ps=3.55 w=1 l=0.15
+X7 VOP_BUF VOPB VSS VSS sky130_fd_pr__nfet_01v8 ad=0.35 pd=2.7 as=0.35 ps=2.7 w=1 l=0.15
+X8 VDD CLK Y VDD sky130_fd_pr__pfet_01v8 ad=0.405 pd=2.7 as=0.4275 ps=2.8 w=0.45 l=0.15
+X9 VDD VOP VON VDD sky130_fd_pr__pfet_01v8 ad=0.4 pd=2.4 as=0.7 ps=4.7 w=2 l=0.15
+X10 VOPB VON VDD VDD sky130_fd_pr__pfet_01v8 ad=0.35 pd=2.7 as=0.35 ps=2.7 w=1 l=0.15
+X11 VDD VOP_BUF Q VDD sky130_fd_pr__pfet_01v8 ad=0.4 pd=2.4 as=0.7 ps=4.7 w=2 l=0.15
+X12 a_2080_n450# VON_BUF VSS VSS sky130_fd_pr__nfet_01v8 ad=0.4925 pd=3.55 as=0.525 ps=3.7 w=1.5 l=0.15
+X13 Y VIN a_n620_n370# VSS sky130_fd_pr__nfet_01v8 ad=0.4 pd=2.4 as=0.4 ps=2.4 w=2 l=0.2
+X14 VOP_BUF VOPB VDD VDD sky130_fd_pr__pfet_01v8 ad=0.7 pd=4.7 as=0.7 ps=4.7 w=2 l=0.15
+X15 VSS VOP_BUF a_1750_n450# VSS sky130_fd_pr__nfet_01v8 ad=0.525 pd=3.7 as=0.4925 ps=3.55 w=1.5 l=0.15
+X16 VDD VON VOP VDD sky130_fd_pr__pfet_01v8 ad=0.4 pd=2.4 as=0.7 ps=4.7 w=2 l=0.15
+X17 QB VON_BUF VDD VDD sky130_fd_pr__pfet_01v8 ad=0.7 pd=4.7 as=0.4 ps=2.4 w=2 l=0.15
+X18 VON_BUF VONB VSS VSS sky130_fd_pr__nfet_01v8 ad=0.35 pd=2.7 as=0.35 ps=2.7 w=1 l=0.15
+X19 a_2080_n450# Q QB VSS sky130_fd_pr__nfet_01v8 ad=0.4925 pd=3.55 as=0.35 ps=2.7 w=1 l=0.15
+X20 VONB VOP VSS VSS sky130_fd_pr__nfet_01v8 ad=0.175 pd=1.7 as=0.175 ps=1.7 w=0.5 l=0.15
+X21 VDD CLK VON VDD sky130_fd_pr__pfet_01v8 ad=0.2 pd=1.4 as=0.35 ps=2.7 w=1 l=0.15
+X22 Q QB VDD VDD sky130_fd_pr__pfet_01v8 ad=0.7 pd=4.7 as=0.4 ps=2.4 w=2 l=0.15
+X23 X VOP VON VSS sky130_fd_pr__nfet_01v8 ad=0.7 pd=4.7 as=0.7 ps=4.7 w=2 l=0.15
+X24 VON_BUF VONB VDD VDD sky130_fd_pr__pfet_01v8 ad=0.7 pd=4.7 as=0.7 ps=4.7 w=2 l=0.15
+X25 VON VOP VDD VDD sky130_fd_pr__pfet_01v8 ad=0.7 pd=4.7 as=0.4 ps=2.4 w=2 l=0.15
+X26 VOP VON VDD VDD sky130_fd_pr__pfet_01v8 ad=0.7 pd=4.7 as=0.4 ps=2.4 w=2 l=0.15
+X27 a_n620_n370# VIN Y VSS sky130_fd_pr__nfet_01v8 ad=0.7 pd=4.7 as=0.4 ps=2.4 w=2 l=0.2
+X28 VONB VOP VDD VDD sky130_fd_pr__pfet_01v8 ad=0.35 pd=2.7 as=0.35 ps=2.7 w=1 l=0.15
+X29 VOPB VON VSS VSS sky130_fd_pr__nfet_01v8 ad=0.175 pd=1.7 as=0.175 ps=1.7 w=0.5 l=0.15
+X30 a_n620_n370# CLK VSS VSS sky130_fd_pr__nfet_01v8 ad=2.1 pd=12.7 as=2.1 ps=12.7 w=6 l=0.15
+.ends
+

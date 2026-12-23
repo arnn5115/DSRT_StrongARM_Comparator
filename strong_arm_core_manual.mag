@@ -1,0 +1,15 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1796303539
+<< metal1 >>
+rect 80 300 400 360
+use sky130_fd_pr__nfet_01v8_5FRGKF  sky130_fd_pr__nfet_01v8_5FRGKF_0
+timestamp 1796303539
+transform 1 0 -25 0 1 340
+box -265 -410 265 410
+use sky130_fd_pr__nfet_01v8_5FRGKF  sky130_fd_pr__nfet_01v8_5FRGKF_1
+timestamp 1796303539
+transform -1 0 505 0 -1 340
+box -265 -410 265 410
+<< end >>

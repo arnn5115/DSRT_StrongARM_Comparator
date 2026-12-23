@@ -1,0 +1,151 @@
+Warning: m=xx on .subckt line will override multiplier m hierarchy!
+
+
+Note: Compatibility modes selected: hs a
+
+
+Circuit: * strongarm post-layout testbench, frequency sweep
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Reset re-loads circuit * strongarm post-layout testbench, frequency sweep
+
+Circuit: * strongarm post-layout testbench, frequency sweep
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+vip                                      0.915
+vin                                      0.885
+xdut.x                                     1.8
+xdut.net1                             0.707245
+xdut.y                                     1.8
+von                                        1.8
+vop                                        1.8
+qb                                    0.876985
+q                                     0.876985
+xdut.net2                             0.010702
+xdut.vop_buf                               1.8
+xdut.net3                             0.010702
+xdut.von_buf                               1.8
+xdut.vopb                          4.65895e-07
+xdut.vonb                          4.65895e-07
+vin#branch                                   0
+vip#branch                                   0
+vclk#branch                                  0
+vdd#branch                        -4.82157e-05
+
+ Reference value :  0.00000e+00 Reference value :  7.97000e-10 Reference value :  1.78700e-09 Reference value :  2.76900e-09 Reference value :  3.76700e-09 Reference value :  4.80700e-09 Reference value :  5.75700e-09 Reference value :  6.67900e-09 Reference value :  7.69700e-09 Reference value :  8.26700e-09 Reference value :  8.87300e-09 Reference value :  9.46100e-09
+No. of Data Rows : 5128
+=== period = 1.0e-9 s ===
+tdel_pos            =  2.08455e-10 targ=  2.71845e-09 trig=  2.51000e-09
+tdel_neg            =  2.08455e-10 targ=  7.71845e-09 trig=  7.51000e-09
+qtot                =  -9.62416e-14 from=  2.50000e-09 to=  3.50000e-09
+edyn = 1.732349e-13
+Reset re-loads circuit * strongarm post-layout testbench, frequency sweep
+
+Circuit: * strongarm post-layout testbench, frequency sweep
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+vip                                      0.915
+vin                                      0.885
+xdut.x                                     1.8
+xdut.net1                             0.707245
+xdut.y                                     1.8
+von                                        1.8
+vop                                        1.8
+qb                                    0.876985
+q                                     0.876985
+xdut.net2                             0.010702
+xdut.vop_buf                               1.8
+xdut.net3                             0.010702
+xdut.von_buf                               1.8
+xdut.vopb                          4.65895e-07
+xdut.vonb                          4.65895e-07
+vin#branch                                   0
+vip#branch                                   0
+vclk#branch                                  0
+vdd#branch                        -4.82157e-05
+
+ Reference value :  0.00000e+00 Reference value :  8.97650e-10 Reference value :  1.92830e-09 Reference value :  2.88360e-09 Reference value :  3.95025e-09 Reference value :  4.81955e-09 Reference value :  5.73020e-09 Reference value :  6.66670e-09 Reference value :  7.61615e-09 Reference value :  8.48480e-09 Reference value :  9.43210e-09 Reference value :  1.04488e-08 Reference value :  1.13532e-08 Reference value :  1.23427e-08
+No. of Data Rows : 6790
+=== period = 1.3333e-9 s ===
+tdel_pos            =  2.11584e-10 targ=  3.55483e-09 trig=  3.34325e-09
+tdel_neg            =  2.11584e-10 targ=  1.02213e-08 trig=  1.00097e-08
+qtot                =  -9.77564e-14 from=  3.33325e-09 to=  4.66655e-09
+edyn = 1.759615e-13
+Reset re-loads circuit * strongarm post-layout testbench, frequency sweep
+
+Circuit: * strongarm post-layout testbench, frequency sweep
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+vip                                      0.915
+vin                                      0.885
+xdut.x                                     1.8
+xdut.net1                             0.707245
+xdut.y                                     1.8
+von                                        1.8
+vop                                        1.8
+qb                                    0.876985
+q                                     0.876985
+xdut.net2                             0.010702
+xdut.vop_buf                               1.8
+xdut.net3                             0.010702
+xdut.von_buf                               1.8
+xdut.vopb                          4.65895e-07
+xdut.vonb                          4.65895e-07
+vin#branch                                   0
+vip#branch                                   0
+vclk#branch                                  0
+vdd#branch                        -4.82157e-05
+
+ Reference value :  0.00000e+00 Reference value :  1.01300e-09 Reference value :  2.03100e-09 Reference value :  3.10100e-09 Reference value :  4.05100e-09 Reference value :  4.97100e-09 Reference value :  5.99500e-09 Reference value :  7.07700e-09 Reference value :  8.04500e-09 Reference value :  9.04700e-09 Reference value :  1.00070e-08 Reference value :  1.09930e-08 Reference value :  1.19150e-08 Reference value :  1.26810e-08 Reference value :  1.35830e-08 Reference value :  1.44810e-08 Reference value :  1.54670e-08
+No. of Data Rows : 8128
+=== period = 1.6e-9 s ===
+tdel_pos            =  2.11980e-10 targ=  4.22198e-09 trig=  4.01000e-09
+
+Warning: command 'plot' is not available during batch simulation, ignored!
+    You may use Gnuplot instead.
+
+
+Warning: command 'plot' is not available during batch simulation, ignored!
+    You may use Gnuplot instead.
+
+
+Warning: command 'plot' is not available during batch simulation, ignored!
+    You may use Gnuplot instead.
+
+tdel_neg            =  2.11980e-10 targ=  1.22220e-08 trig=  1.20100e-08
+qtot                =  -9.79158e-14 from=  4.00000e-09 to=  5.60000e-09
+edyn = 1.762484e-13
+Note: Simulation executed from .control section 

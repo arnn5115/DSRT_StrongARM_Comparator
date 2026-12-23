@@ -1,0 +1,142 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1797866875
+<< metal1 >>
+rect 0 0 200 200
+rect 0 -400 200 -200
+rect 0 -800 200 -600
+rect 0 -1200 200 -1000
+rect 0 -1600 200 -1400
+rect 0 -2000 200 -1800
+rect 0 -2400 200 -2200
+rect 0 -2800 200 -2600
+rect 0 -3200 200 -3000
+use sky130_fd_pr__nfet_01v8_H4494T  XM1
+timestamp 0
+transform 1 0 212 0 1 -2843
+box 0 0 1 1
+use sky130_fd_pr__nfet_01v8_H4494T  XM2
+timestamp 0
+transform 1 0 689 0 1 -2896
+box 0 0 1 1
+use sky130_fd_pr__nfet_01v8_NK2ZG9  XM3
+timestamp 0
+transform 1 0 1112 0 1 -2949
+box 0 0 1 1
+use sky130_fd_pr__nfet_01v8_NK2ZG9  XM4
+timestamp 0
+transform 1 0 1481 0 1 -3002
+box 0 0 1 1
+use sky130_fd_pr__pfet_01v8_GLYG6J  XM5
+timestamp 0
+transform 1 0 1902 0 1 -3046
+box 0 0 1 1
+use sky130_fd_pr__pfet_01v8_GLYG6J  XM6
+timestamp 0
+transform 1 0 2375 0 1 -3099
+box 0 0 1 1
+use sky130_fd_pr__nfet_01v8_34VMYE  XM7
+timestamp 0
+transform 1 0 4745 0 1 -3526
+box 0 0 1 1
+use sky130_fd_pr__nfet_01v8_ELAUGD  XM8
+timestamp 0
+transform 1 0 5852 0 1 -3635
+box 0 0 1 1
+use sky130_fd_pr__nfet_01v8_34VMYE  XM9
+timestamp 0
+transform 1 0 6221 0 1 -3738
+box 0 0 1 1
+use sky130_fd_pr__nfet_01v8_ELAUGD  XM10
+timestamp 0
+transform 1 0 7328 0 1 -3847
+box 0 0 1 1
+use sky130_fd_pr__nfet_01v8_PHAC7Z  XMNB1
+timestamp 0
+transform 1 0 8066 0 1 -4053
+box 0 0 1 1
+use sky130_fd_pr__nfet_01v8_34VMYE  XMNB2
+timestamp 0
+transform 1 0 8804 0 1 -4109
+box 0 0 1 1
+use sky130_fd_pr__nfet_01v8_PHAC7Z  XMNB3
+timestamp 0
+transform 1 0 9542 0 1 -4265
+box 0 0 1 1
+use sky130_fd_pr__nfet_01v8_34VMYE  XMNB4
+timestamp 0
+transform 1 0 10280 0 1 -4321
+box 0 0 1 1
+use sky130_fd_pr__pfet_01v8_7HN6Y2  XMPB1
+timestamp 0
+transform 1 0 7697 0 1 -3941
+box 0 0 1 1
+use sky130_fd_pr__pfet_01v8_VJT448  XMPB2
+timestamp 0
+transform 1 0 8435 0 1 -3947
+box 0 0 1 1
+use sky130_fd_pr__pfet_01v8_7HN6Y2  XMPB3
+timestamp 0
+transform 1 0 9173 0 1 -4153
+box 0 0 1 1
+use sky130_fd_pr__pfet_01v8_VJT448  XMPB4
+timestamp 0
+transform 1 0 9911 0 1 -4159
+box 0 0 1 1
+use sky130_fd_pr__nfet_01v8_BEYE33  XMTail
+timestamp 0
+transform 1 0 4324 0 1 -3273
+box 0 0 1 1
+use sky130_fd_pr__pfet_01v8_FQ5XRT  XS1
+timestamp 0
+transform 1 0 3903 0 1 -3469
+box 0 0 1 1
+use sky130_fd_pr__pfet_01v8_FQ5XRT  XS2
+timestamp 0
+transform 1 0 3534 0 1 -3416
+box 0 0 1 1
+use sky130_fd_pr__pfet_01v8_7HN6Y2  XS3
+timestamp 0
+transform 1 0 2796 0 1 -3252
+box 0 0 1 1
+use sky130_fd_pr__pfet_01v8_7HN6Y2  XS4
+timestamp 0
+transform 1 0 3165 0 1 -3305
+box 0 0 1 1
+use sky130_fd_pr__pfet_01v8_VJT448  XS5
+timestamp 0
+transform 1 0 5114 0 1 -3470
+box 0 0 1 1
+use sky130_fd_pr__pfet_01v8_VJT448  XS6
+timestamp 0
+transform 1 0 5483 0 1 -3523
+box 0 0 1 1
+use sky130_fd_pr__pfet_01v8_VJT448  XS7
+timestamp 0
+transform 1 0 6590 0 1 -3682
+box 0 0 1 1
+use sky130_fd_pr__pfet_01v8_VJT448  XS8
+timestamp 0
+transform 1 0 6959 0 1 -3735
+box 0 0 1 1
+<< labels >>
+flabel metal1 0 0 200 200 0 FreeSans 1600 0 0 0 VDD
+port 0 nsew
+flabel metal1 0 -400 200 -200 0 FreeSans 1600 0 0 0 VOP
+port 1 nsew
+flabel metal1 0 -800 200 -600 0 FreeSans 1600 0 0 0 VON
+port 2 nsew
+flabel metal1 0 -1200 200 -1000 0 FreeSans 1600 0 0 0 Q
+port 3 nsew
+flabel metal1 0 -1600 200 -1400 0 FreeSans 1600 0 0 0 QB
+port 4 nsew
+flabel metal1 0 -2000 200 -1800 0 FreeSans 1600 0 0 0 VIP
+port 5 nsew
+flabel metal1 0 -2400 200 -2200 0 FreeSans 1600 0 0 0 VIN
+port 6 nsew
+flabel metal1 0 -2800 200 -2600 0 FreeSans 1600 0 0 0 CLK
+port 7 nsew
+flabel metal1 0 -3200 200 -3000 0 FreeSans 1600 0 0 0 VSS
+port 8 nsew
+<< end >>
